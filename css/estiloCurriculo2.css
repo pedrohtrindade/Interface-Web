@@ -1,0 +1,28 @@
+body{
+    background-color: antiquewhite;
+}
+
+#titulo1{
+    text-align: center;
+    font-size: 70px;
+    color: brown;
+    font-style: italic;
+}
+
+#titulo2{
+    text-align: justify;
+    font-size: 30px ;
+}
+
+a{
+    text-decoration: none;
+    color: brown;
+}
+
+hr {
+    border: none;
+    height: 10px;
+    background: linear-gradient(to right, #eee, brown, #eee);
+}
+
+
